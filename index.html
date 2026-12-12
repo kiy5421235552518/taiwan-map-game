@@ -321,19 +321,37 @@
     font-weight: 600;
   }
   ruby {
-    ruby-align: center;
-    margin: 0 1px;
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 2px;
+    line-height: 1.2;
   }
   rt {
-    font-size: 0.56em;
-    font-weight: 700;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    font-size: 0.45em;
+    line-height: 1.05;
+    font-weight: 800;
     color: #475569;
-    letter-spacing: 0;
+    margin-left: 1px;
+    letter-spacing: -1px;
   }
   .grade-low rt {
-    font-size: 16px;
+    font-size: 13px;
     color: #be185d;
     font-weight: 800;
+  }
+  .grade-low .family-relation-label ruby {
+    margin: 0 3px;
+  }
+  .grade-low .family-relation-label rt {
+    font-size: 14px;
   }
 
   /* Floating Drag Clone */
